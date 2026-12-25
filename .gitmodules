@@ -21,11 +21,7 @@
 [submodule "YARF"]
 	path = YARF
 	url = https://github.com/kapelner/YARF
-	subdir = YARF
-[submodule "YARFJARs"]
-	path = YARFJARs
-	url = https://github.com/kapelner/YARF
-	subdir = YARFJARs
+	subdir = R
 [submodule "bartMachine"]
 	path = bartMachine
 	url = https://github.com/kapelner/bartMachine
