@@ -25,7 +25,7 @@
 [submodule "bartMachine"]
 	path = bartMachine
 	url = https://github.com/kapelner/bartMachine
-	subdir = bartMachine
+	subdir = R
 [submodule "bartMachineJARs"]
 	path = bartMachineJARs
 	url = https://github.com/kapelner/bartMachine
